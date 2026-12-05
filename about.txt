@@ -1,0 +1,8 @@
+MY GITHUB LEARNING JOURNEY
+
+Lesson 1: Understanding GitHub
+Lesson 2: Installing Git
+Lesson 3: Uploading my first project
+Lesson 4: Managing project changes
+
+My goal is to become a professional GitHub user.
